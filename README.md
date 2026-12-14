@@ -87,9 +87,7 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering & Techno
 
 ### 🧠 Machine Learning & Deep Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-</p>
+
 
 <p>
   <code>Scikit-learn</code> ·
@@ -102,9 +100,7 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering & Techno
 
 ### 🤖 AI & Generative AI
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github" />
-</p>
+
 
 <p>
   <code>LLMs</code> ·
