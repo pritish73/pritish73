@@ -1,36 +1,122 @@
-<h1 align="center">Hi 👋, I'm Pritish Dutta</h1>
-<h3 align="center">🚀 AI Engineer | Computer Vision | Real-Time Intelligent Systems</h3>
- 
+# 👋 Hi, I'm Pritish Dutta
+
+### AI/ML Engineer | Computer Vision | Deep Learning | Intelligent Systems
+
 <p align="center">
   <a href="https://portfolio-m8vg.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-Visit-blue?style=for-the-badge&logo=vercel">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/pritish-dutta-06aa43247/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:pritishdutta@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=AI+Engineer;Computer+Vision+Specialist;Real-time+AI+Systems;Machine+Learning+Developer&center=true&width=600&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;Computer+Vision+%26+Deep+Learning;Exploring+Agentic+AI+%26+LLMs;Turning+Ideas+Into+Real-World+Solutions" />
 </p>
 
 ---
 
 ## 🧠 About Me
-- 🔭 Building **AI-driven systems**
-- ⚡ Passionate about **Computer Vision & Intelligent Systems**
-- 🧩 Focused on **real-time ML & scalable AI pipelines**
-- 📚 Exploring **Optimization & Efficient Models**
-- 🎯 Goal: Build **impactful AI products at scale**
+
+I'm a Computer Engineering student at **Thapar Institute of Engineering & Technology**, passionate about building intelligent systems that solve real-world problems.
+
+- 🔭 Working on **Computer Vision, Deep Learning & AI-powered applications**.
+- 🤖 Exploring **Agentic AI, LLMs, RAG and intelligent research systems**.
+- 👁️ Interested in real-time object detection, visual understanding and AI optimization.
+- ⚡ Building practical AI solutions with a focus on performance and scalability.
+- 💻 Continuously improving my problem-solving and software engineering skills.
 
 ---
 
-## 🚧 Currently Working On
-- 🖐️ Real-time **Gesture-Based Systems**
-- 🧠 **Advanced Computer Vision Models**
-- ⚡ **Low-latency AI systems**
-- 🌐 Improving my **portfolio & problem-solving skills**
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3>🧠 AI Research Copilot</h3>
+<p>An AI-powered research assistant designed to explore, retrieve and analyze research information using intelligent agents and web-based tools.</p>
+<p><b>Tech:</b> Python, LLMs, Agentic AI, RAG</p>
+<a href="https://github.com/pritish73/AI-Research-Copilot">View Repository →</a>
+</td>
+<td width="50%">
+<h3>🖐️ Gesture-Based Virtual Whiteboard</h3>
+<p>A real-time computer vision application that enables touchless drawing, erasing and interaction through hand gestures.</p>
+<p><b>Tech:</b> Python, OpenCV, MediaPipe</p>
+<a href="https://github.com/pritish73/ai-gesture-virtual-whiteboard">View Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🧬 Intracranial Hemorrhage Detection</h3>
+<p>A deep learning-based medical image classification system using EfficientNet-B0 to identify intracranial hemorrhage from brain CT images.</p>
+<p><b>Tech:</b> PyTorch, EfficientNet, timm</p>
+</td>
+<td width="50%">
+<h3>🔬 Autonomous Research Agent</h3>
+<p>A research automation system that processes academic papers, extracts information, creates semantic chunks and enables intelligent document retrieval.</p>
+<p><b>Tech:</b> Python, PyMuPDF, Embeddings, FAISS</p>
+<a href="https://github.com/pritish73/autonomous-research-agent">View Repository →</a>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧩 Problem Solving (Live Stats)
+## 💼 Current Experience & Research
+
+- **AR/VR Development:** Building an AR-based scuba diving training simulation with interactive 3D environments and YOLOv8-based computer vision.
+- **AI/ML Research:** Working on machine learning approaches for mind-wandering detection, focusing on model development and optimization.
+- **AI Engineering:** Exploring multi-agent architectures, research automation and intelligent information retrieval.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,r" />
+</p>
+
+### Machine Learning & Deep Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+</p>
+
+`Scikit-learn` · `YOLOv8` · `EfficientNet` · `CNN-LSTM` · `MediaPipe` · `FAISS`
+
+### AI & Generative AI
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github" />
+</p>
+
+`LLMs` · `RAG` · `Agentic AI` · `Embeddings` · `Mistral` · `LangChain`
+
+### Development & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,html,css,mongodb,vscode,git,github,linux" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pritish73&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pritish73&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=pritish73&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 💻 Problem Solving
+
 <p align="center">
   <a href="https://leetcode.com/u/PritishDutta/">
     <img src="https://leetcard.jacoblin.cool/PritishDutta?theme=dark&font=baloo&ext=heatmap" />
@@ -38,61 +124,41 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-Active%20Problem%20Solver-orange?style=for-the-badge&logo=leetcode">
+  <a href="https://leetcode.com/u/PritishDutta/">
+    <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 </p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🌐 Let's Connect
 
-### 👨‍💻 Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,r" />
-</p>
-
-### ⚙️ Frameworks & Libraries
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,flask" />
-</p>
-
-### 🌐 Tools & Technologies
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,mongodb,git,vscode" />
-</p>
-
----
-
-## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pritish73&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pritish73&theme=tokyonight" />
+  <a href="https://github.com/pritish73">
+    <img src="https://skillicons.dev/icons?i=github" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/pritish-dutta-06aa43247/">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/PritishDutta/">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="42" />
+  </a>
 </p>
 
-
----
-
-## 🌐 Connect With Me
-<p align="left">
-<a href="https://www.linkedin.com/in/pritish-dutta-06aa43247/">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-<a href="https://leetcode.com/u/PritishDutta/">
-  <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="40"/>
-</a>
-<a href="https://github.com/pritish73">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-</p>
-
----
-
-## 💡 Quote
 <p align="center">
-  <i>"Building intelligent systems that bridge vision and reality."</i>
+  <a href="https://portfolio-m8vg.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/pritish73">GitHub</a> •
+  <a href="https://www.linkedin.com/in/pritish-dutta-06aa43247/">LinkedIn</a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pritish73&label=Profile%20views&color=0e75b6&style=flat" />
+  <i>"Building intelligent systems. Turning ideas into impact."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pritish73&label=Profile%20Views&color=36BCF7&style=flat-square" />
 </p>
