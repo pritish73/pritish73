@@ -111,13 +111,7 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering & Techno
   <code>LangChain</code>
 </p>
 
-### ⚙️ Development & Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,html,css,mongodb,vscode,git,github,linux" />
-</p>
-
----
 
 ## 📊 GitHub Analytics
 
